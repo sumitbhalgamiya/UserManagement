@@ -1,0 +1,156 @@
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.deps.json
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.runtimeconfig.json
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.runtimeconfig.dev.json
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.dll
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csprojAssemblyReference.cache
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csproj.CoreCompileInputs.cache
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorAssemblyInfo.cache
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorAssemblyInfo.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.AssemblyInfoInputs.cache
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.AssemblyInfo.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.TagHelpers.input.cache
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.TagHelpers.output.cache
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorCoreGenerate.cache
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\About.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Contact.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Error.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Index.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Privacy.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_CookieConsentPartial.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_Layout.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_ValidationScriptsPartial.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\_ViewImports.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\_ViewStart.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorTargetAssemblyInfo.cache
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorTargetAssemblyInfo.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.pdb
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.Views.dll
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.Views.pdb
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.Views.pdb
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.dll
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.pdb
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csproj.CopyComplete
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Create.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Delete.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Details.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Edit.g.cshtml.cs
+D:\Sumit\.Net Practice Project\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Index.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.deps.json
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.runtimeconfig.json
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.runtimeconfig.dev.json
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.dll
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.pdb
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.Views.dll
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.Views.pdb
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csprojAssemblyReference.cache
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csproj.CoreCompileInputs.cache
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorAssemblyInfo.cache
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorAssemblyInfo.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.AssemblyInfoInputs.cache
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.AssemblyInfo.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.TagHelpers.input.cache
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.TagHelpers.output.cache
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorCoreGenerate.cache
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\About.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Contact.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Error.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Index.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Privacy.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_CookieConsentPartial.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_Layout.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_ValidationScriptsPartial.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Create.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Delete.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Details.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Edit.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Index.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\_ViewImports.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\_ViewStart.g.cshtml.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorTargetAssemblyInfo.cache
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorTargetAssemblyInfo.cs
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.Views.pdb
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.dll
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.pdb
+D:\Sumit\.Net Practice Project\.Net Core & MVC Projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csproj.CopyComplete
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\appsettings.Development.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\appsettings.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.deps.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.runtimeconfig.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.runtimeconfig.dev.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.dll
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.pdb
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.Views.dll
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.Views.pdb
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csproj.AssemblyReference.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.AssemblyInfoInputs.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.AssemblyInfo.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csproj.CoreCompileInputs.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorAssemblyInfo.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorAssemblyInfo.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.TagHelpers.input.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.TagHelpers.output.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorCoreGenerate.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\About.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Contact.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Error.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Index.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Privacy.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_CookieConsentPartial.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_Layout.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_ValidationScriptsPartial.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Create.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Delete.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Details.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Edit.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Index.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\_ViewImports.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\_ViewStart.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorTargetAssemblyInfo.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorTargetAssemblyInfo.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.Views.pdb
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.dll
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.pdb
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.genruntimeconfig.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Practice projects\CRUDAppCore\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppC.7C831A6F.Up2Date
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\appsettings.Development.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\appsettings.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.deps.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.runtimeconfig.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.runtimeconfig.dev.json
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.dll
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.pdb
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.Views.dll
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\bin\Debug\netcoreapp2.1\CRUDAppCore.Views.pdb
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csproj.AssemblyReference.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.AssemblyInfoInputs.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.AssemblyInfo.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.csproj.CoreCompileInputs.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorAssemblyInfo.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorAssemblyInfo.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.TagHelpers.input.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.TagHelpers.output.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorCoreGenerate.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\About.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Contact.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Error.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Index.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Privacy.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_CookieConsentPartial.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_Layout.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Shared\_ValidationScriptsPartial.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Create.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Delete.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Details.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Edit.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\Users\Index.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\_ViewImports.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\Razor\Pages\_ViewStart.cshtml.g.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorTargetAssemblyInfo.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.RazorTargetAssemblyInfo.cs
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.Views.pdb
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.dll
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.pdb
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppCore.genruntimeconfig.cache
+D:\Sumit\Projects\.Net Practice Project\.Net Core & MVC Projects\Live Projects\Projects with Entity Framework(With Migration)\UserManagement\CRUDAppCore\obj\Debug\netcoreapp2.1\CRUDAppC.7C831A6F.Up2Date

@@ -1,0 +1,208 @@
+﻿@page
+@model CRUDAppCore.Pages.Users.IndexModel
+
+@{
+    ViewData["Title"] = "Users";
+}
+
+<style>
+
+    .page-header {
+        margin-bottom: 20px;
+    }
+
+    .page-title {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #111827;
+    }
+
+    .modern-card {
+
+        border: none;
+
+        border-radius: 20px;
+
+        background: #ffffff;
+
+        box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+
+        overflow: hidden;
+    }
+
+    /* =========================
+       BUTTONS
+    ========================== */
+
+    .btn-primary {
+
+        background: linear-gradient(135deg, #4f46e5, #7c3aed);
+
+        border: none;
+
+        border-radius: 12px;
+
+        padding: 10px 18px;
+
+        font-weight: 600;
+
+        transition: 0.3s ease;
+
+        box-shadow: 0 8px 20px rgba(79,70,229,0.25);
+    }
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 30px rgba(79,70,229,0.35);
+    }
+
+    .btn-warning,
+    .btn-info,
+    .btn-danger {
+
+        border-radius: 10px;
+
+        font-weight: 600;
+
+        padding: 6px 12px;
+    }
+
+    /* =========================
+       TABLE
+    ========================== */
+
+    .table thead {
+
+        background: linear-gradient(135deg, #111827, #374151);
+
+        color: white;
+    }
+
+    .table thead th {
+        border: none !important;
+        padding: 16px !important;
+        font-weight: 600;
+    }
+
+    .table tbody td {
+        padding: 14px !important;
+        vertical-align: middle;
+    }
+
+    .table tbody tr {
+        transition: 0.2s ease;
+    }
+
+    .table tbody tr:hover {
+        background: rgba(79,70,229,0.05);
+        transform: scale(1.002);
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================== */
+
+    @@media (max-width: 768px) {
+
+        .page-title {
+            font-size: 1.6rem;
+        }
+
+        .btn {
+            font-size: 0.85rem;
+        }
+
+        .table {
+            font-size: 0.9rem;
+        }
+    }
+
+</style>
+
+<div class="container mt-5">
+
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center page-header">
+
+        <h2 class="page-title">Users</h2>
+
+        <a asp-page="Create" class="btn btn-primary">
+            + Create New
+        </a>
+
+    </div>
+
+    <!-- Table Card -->
+    <div class="modern-card">
+
+        <div class="table-responsive">
+
+            <table class="table table-hover align-middle mb-0">
+
+                <thead>
+                    <tr>
+                        <th>
+                            @Html.DisplayNameFor(model => model.User[0].Name)
+                        </th>
+
+                        <th>
+                            @Html.DisplayNameFor(model => model.User[0].Email)
+                        </th>
+
+                        <th class="text-end">
+                            Actions
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    @foreach (var item in Model.User)
+                    {
+                        <tr>
+
+                            <td class="fw-semibold">
+                                @Html.DisplayFor(modelItem => item.Name)
+                            </td>
+
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Email)
+                            </td>
+
+                            <td class="text-end">
+
+                                <a asp-page="./Edit"
+                                   asp-route-id="@item.ID"
+                                   class="btn btn-sm btn-warning me-1">
+
+                                    Edit
+                                </a>
+
+                                <a asp-page="./Details"
+                                   asp-route-id="@item.ID"
+                                   class="btn btn-sm btn-info text-white me-1">
+
+                                    Details
+                                </a>
+
+                                <a asp-page="./Delete"
+                                   asp-route-id="@item.ID"
+                                   class="btn btn-sm btn-danger">
+
+                                    Delete
+                                </a>
+
+                            </td>
+
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
